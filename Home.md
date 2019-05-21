@@ -1,4 +1,6 @@
-# [Code VS Reborn](https://codevs.jp/) に提出したAIについての解説ページです。
+# 本Wikiについて
+
+本Wikiは、[Code VS Reborn](https://codevs.jp/) に提出したAIについての解説ページです。
 
 [予選](https://codevs.jp/user/ranking)は同率の４位でした。決勝は5/25に行われるので現時点では結果は不明です。
 
