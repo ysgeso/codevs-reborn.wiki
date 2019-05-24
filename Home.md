@@ -12,7 +12,7 @@
 
 * [ゲームのルール](https://static.codevs.jp/reborn/rule.pdf)。
 * ゲーム木、ビーム探索など、この手のゲームのAIを作成する際に必要となる基礎知識。
-* 256ビットの論理演算を一度のCPU命令で高速に実行するSIMD(Single Instruction Multiple Data)命令や、64ビットの特殊なビット演算を行う事ができる BMI(Bit Manipulation Instructions Sets)命令。
+* 256ビットの論理演算を一度のCPU命令で高速に実行するSIMD(Single Instruction Multiple Data)命令や、64ビットの特殊なビット演算を行う事ができる BMI(Bit Manipulation Instructions Sets)命令など。
 
 ## 更新情報：
 ### 2019/05/23:
