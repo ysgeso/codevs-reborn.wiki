@@ -4,7 +4,7 @@
 
 本Wikiは、[Code VS Reborn](https://codevs.jp/) に提出したAIについての解説ページです。
 
-[予選](https://codevs.jp/user/ranking)は同率の４位でした。」
+[予選](https://codevs.jp/user/ranking)は同率の４位でした。
 
 決勝は残念ながら初戦敗退で4位でした。なんか予選では絶対しないような変な動きをしてたので、何かがバグってた模様・・・
 
