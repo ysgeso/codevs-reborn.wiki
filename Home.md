@@ -63,7 +63,7 @@
 
 なお、サブミット環境とほぼ同じ条件で実行させたい場合は、下記のパラメータで動作させると良いのではないかと思います（一応動くことは確認しました）。実際にこのコードを予選のサブミット環境で走らせてはいないので、変な動作をする可能性はあります。
 
-`-bw 5000 -bcw 1500 -bd 16 -bcm 12 -bcm- -1 -bcm2 -1 -bminx 2 -bmaxx 6 -bhm 0 -nbhm 0 -nc -nbw 700 -nbcw 350 -nbihd 10 -nftl 1350 -bihmax 70 -bihmin 70 -bihd 35 -hl1 -20 -hl2 -10 -emdh -5 -ai2 -ai3 -fmcn 10 -fmcm -10 -smcm -5 -nbminc 9 -nfb -ut`
+`-bw 5000 -bcw 1500 -bd 16 -bcm 12 -bcm- 1 -bcm2 -1 -bminx 2 -bmaxx 6 -bhm 0 -nbhm 0 -nc -nbw 700 -nbcw 350 -nbihd 10 -nftl 1350 -bihmax 70 -bihmin 70 -bihd 35 -hl1 -20 -hl2 -10 -emdh -5 -ai2 -ai3 -fmcn 10 -fmcm -10 -smcm -5 -nbminc 9 -nfb -ut`
 
 なお、予選から決勝までの間に行った何が改悪、もしくはバグっていたのかはまだ調べていませんが、コードは予選時のものは決勝時のものよりもさらに読みづらいと思いますので、中身をみるのはあまりお勧めしません。
 
